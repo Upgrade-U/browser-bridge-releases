@@ -23,3 +23,7 @@
 - Имена покупателей не сохраняются.
 - Оферта Wildberries запрещает автоматический сбор данных, поэтому магазин может ограничить доступ. Автопрокрутку можно выключить и листать самому.
 - Приложение не связано с Wildberries и OpenAI.
+
+## Чужие библиотеки
+
+Внутри приложения есть библиотеки AndroidX, Jetpack Compose, Kotlin, OkHttp, Okio, Guava и JSpecify под лицензией [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) и [список публичных доменов](https://publicsuffix.org) под лицензией [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/).
